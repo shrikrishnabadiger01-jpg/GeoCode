@@ -8,7 +8,7 @@ height = 0.16503906
 [sub_resource type="CylinderMesh" id="CylinderMesh_xfjjf"]
 top_radius = 0.3
 bottom_radius = 0.3
-height = 3.665039
+height = 2.6157227
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_gxova"]
 radius = 0.7
@@ -20,7 +20,7 @@ height = 2.8203125
 mesh = SubResource("CylinderMesh_g4v7s")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=895719849]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.83251953, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3571777, 0)
 mesh = SubResource("CylinderMesh_xfjjf")
 
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=1167121928]
