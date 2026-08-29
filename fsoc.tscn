@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://biem4uwy4n8lc"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_g4v7s"]
+top_radius = 3.0
+bottom_radius = 3.0
+height = 0.3
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yf5fn"]
+top_radius = 0.25
+bottom_radius = 0.25
+height = 3.309082
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_57qmd"]
+radius = 0.7
+height = 3.180664
+
+[sub_resource type="TorusMesh" id="TorusMesh_d0u6y"]
+inner_radius = 0.222
+outer_radius = 0.044
+
+[node name="FSOC" type="Node3D" unique_id=986367640]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1159464858]
+mesh = SubResource("CylinderMesh_g4v7s")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1973726300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.96117496, 0)
+mesh = SubResource("CylinderMesh_yf5fn")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=745912711]
+transform = Transform3D(-0.0040146112, 0.999992, 0, -0.999992, -0.0040146112, 0, 0, 0, 1, 0.5903273, 2.7077756, 0)
+mesh = SubResource("CapsuleMesh_57qmd")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=696382368]
+transform = Transform3D(0.026294727, -0.9996542, 0, 0.9996542, 0.026294727, 0, 0, 0, 1, -0.23260647, 3.5892992, -0.055456042)
+mesh = SubResource("TorusMesh_d0u6y")
